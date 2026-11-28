@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:49:51.186Z",
+  "groups": [
+    {
+      "id": "996fd7af-f3da-4e86-af4a-e4d08131b510",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "c4c04e03-04ec-4ac7-9811-7d2518f2da85",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "8bde34a0-eb01-499f-a0c8-69defb941e64",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The first vague requirement is that the app should suggest Safe Exchange Zones and force users to select one before they can chat. It does not explain which locations can be considered safe zones or who is responsible for choosing and approving these locations. It is also unclear whether users can change the meeting location after selecting it or what happens if they cannot agree on a safe zone.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
