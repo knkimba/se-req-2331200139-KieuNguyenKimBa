@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:32:42.426Z",
+  "savedAt": "2026-11-28T06:39:51.962Z",
   "groups": [
     {
       "id": "996fd7af-f3da-4e86-af4a-e4d08131b510",
@@ -22,8 +22,8 @@
     "ambiguity1": "The first vague requirement is that advisors can manually override prerequisites if a student has special permission. It does not explain what kind of special permission a student needs or who can give that permission. It is also unclear whether advisors need to give a reason or provide proof before changing the prerequisite rules.",
     "ambiguity2": "The second vague requirement is that students cannot add full courses to their roadmap, but they can still plan four years ahead. The system cannot know whether a course will be full or have available seats in the next few years. Therefore, it is unclear whether students can add these courses as future plans or whether the system should block them because their availability is unknown.",
     "conflictSolution": "The Registrar wants students to be blocked from adding full courses to their roadmaps, but the Head of Advising wants students to plan their courses four years ahead, even when future course availability is unknown. The system should separate course planning from course registration, allowing students to add any courses to their future roadmaps regardless of availability. However, when students actually register for a course, the system should check the live database and only allow registration if there are available seats.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security: The system must protect student information and schedules so that students can only view their own schedules. This prevents unauthorized access to private student data.",
+    "nfr2": "Performance: The system should respond quickly when students search for courses, check prerequisites, or update their roadmaps. This helps students complete their tasks without waiting too long.",
+    "nfr3": "Usability: The system should have a simple and user-friendly interface that allows students to easily drag and drop courses into their calendars. It should also warn students about early classes, such as 8:00 AM classes, to help them choose suitable schedules."
   }
 }
