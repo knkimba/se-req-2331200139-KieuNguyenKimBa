@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:19:26.610Z",
+  "groups": [
+    {
+      "id": "996fd7af-f3da-4e86-af4a-e4d08131b510",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "c4c04e03-04ec-4ac7-9811-7d2518f2da85",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "8bde34a0-eb01-499f-a0c8-69defb941e64",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The first vague requirement is that advisors can manually override prerequisites if a student has special permission. It does not explain what kind of special permission a student needs or who can give that permission. It is also unclear whether advisors need to give a reason or provide proof before changing the prerequisite rules.\n\n",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
