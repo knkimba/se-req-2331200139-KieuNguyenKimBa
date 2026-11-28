@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:53:21.962Z",
+  "savedAt": "2026-11-28T07:00:06.026Z",
   "groups": [
     {
       "id": "996fd7af-f3da-4e86-af4a-e4d08131b510",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "The first vague requirement is that the app should suggest Safe Exchange Zones and force users to select one before they can chat. It does not explain which locations can be considered safe zones or who is responsible for choosing and approving these locations. It is also unclear whether users can change the meeting location after selecting it or what happens if they cannot agree on a safe zone.",
     "ambiguity2": "The second vague requirement is that the Student Union wants to collect a 2% transaction fee from each sale. The Legal Team says that the university cannot handle payments, but the Student Union still wants to collect money from transactions. It is unclear how the app can collect the 2% fee if payments are made directly between students through Zalopay or cash.",
-    "conflictSolution": "",
+    "conflictSolution": "The Student Union President wants the app to collect a 2% transaction fee from every sale, but the Legal Team does not allow the university to handle or process any payments. The app should charge sellers a small monthly membership fee instead of collecting 2% from each transaction. Students can continue paying each other directly through Zalopay or cash, so the university does not need to handle any payments.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
