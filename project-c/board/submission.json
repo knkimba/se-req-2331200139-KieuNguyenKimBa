@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:16:39.242Z",
+  "savedAt": "2026-11-28T07:22:18.090Z",
   "groups": [
     {
       "id": "996fd7af-f3da-4e86-af4a-e4d08131b510",
@@ -22,8 +22,8 @@
     "ambiguity1": "The first vague requirement is that the kitchen display system needs to work offline for at least 10 minutes and sync once the internet connection is back. It does not explain which functions should still work when the internet is disconnected, such as viewing new orders or updating order statuses. It is also unclear how the system should handle orders if multiple changes happen while offline and how to sync them when the connection returns.",
     "ambiguity2": "The second vague requirement is that the Marketing Department wants to send push notifications to students at 11:30 AM offering a discount on the daily special. It does not specify whether all students should receive the notifications or only students who have agreed to receive promotions. It is also unclear how often notifications should be sent and whether students can turn them off.",
     "conflictSolution": "The Cafeteria Manager wants students to order food quickly through their phones to reduce waiting time, but the Chef wants to make sure that sold-out items are removed from the menu immediately to prevent students from ordering unavailable food. The system should allow the Chef to update an item's status to “Sold Out” instantly, and the menu should update automatically on students' phones. This allows students to order available food without wasting time choosing items that are no longer available.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Reliability: The kitchen display system must continue working for at least 10 minutes when the internet connection is lost. It should also save order information and automatically sync all changes once the internet connection is restored.",
+    "nfr2": "Usability: The system should have a simple and user-friendly interface that allows students to easily search for food and filter menu items based on their allergies. This helps students find suitable food quickly and makes ordering more convenient.",
+    "nfr3": "Scalability: The system should be able to handle a large number of students placing orders at the same time, especially during lunch hours. This ensures that the app continues to work smoothly even when many students use it at once."
   }
 }
