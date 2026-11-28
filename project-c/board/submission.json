@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T07:09:06.770Z",
+  "savedAt": "2026-11-28T07:12:54.169Z",
   "groups": [
     {
       "id": "996fd7af-f3da-4e86-af4a-e4d08131b510",
@@ -20,7 +20,7 @@
   "tickets": [],
   "analysis": {
     "ambiguity1": "The first vague requirement is that the kitchen display system needs to work offline for at least 10 minutes and sync once the internet connection is back. It does not explain which functions should still work when the internet is disconnected, such as viewing new orders or updating order statuses. It is also unclear how the system should handle orders if multiple changes happen while offline and how to sync them when the connection returns.",
-    "ambiguity2": "",
+    "ambiguity2": "The second vague requirement is that the Marketing Department wants to send push notifications to students at 11:30 AM offering a discount on the daily special. It does not specify whether all students should receive the notifications or only students who have agreed to receive promotions. It is also unclear how often notifications should be sent and whether students can turn them off.",
     "conflictSolution": "",
     "nfr1": "",
     "nfr2": "",
