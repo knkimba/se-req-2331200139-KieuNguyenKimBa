@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T07:09:06.770Z",
+  "groups": [
+    {
+      "id": "996fd7af-f3da-4e86-af4a-e4d08131b510",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "c4c04e03-04ec-4ac7-9811-7d2518f2da85",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "8bde34a0-eb01-499f-a0c8-69defb941e64",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "The first vague requirement is that the kitchen display system needs to work offline for at least 10 minutes and sync once the internet connection is back. It does not explain which functions should still work when the internet is disconnected, such as viewing new orders or updating order statuses. It is also unclear how the system should handle orders if multiple changes happen while offline and how to sync them when the connection returns.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
