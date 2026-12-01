@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T04:54:21.150Z",
+  "savedAt": "2026-12-01T04:57:36.315Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -26,6 +26,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": "Student"
+    },
+    {
+      "id": "97603bbd-bf10-40c0-8e6a-2d98b866c701",
+      "title": "US2 - Drag-and-Drop Weekly Schedule",
+      "description": "As a Student, I want to drag and drop courses into a weekly calendar, so that I can easily organize my classes and see time conflicts.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student"
     }
   ],
