@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:29:14.337Z",
+  "savedAt": "2026-12-01T05:30:22.726Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "Urgent",
       "owner": "Student"
+    },
+    {
+      "id": "c67883b3-d605-44da-a5e2-46500ee41723",
+      "title": "US5 – Update Food Availability Status",
+      "description": "As a Chef, I want to update food availability and mark items as \"Sold Out\", so that it immediately disappears or locks on students' mobile menus, preventing orders for unavailable food.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
