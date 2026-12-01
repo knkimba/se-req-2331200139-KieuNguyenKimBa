@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:09:16.965Z",
+  "savedAt": "2026-12-01T05:11:56.777Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -26,6 +26,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": "Student"
+    },
+    {
+      "id": "d54e0209-7807-4762-8fdc-25816f8c5378",
+      "title": "US2 – Scan Barcode to Auto-Fill Item Details",
+      "description": "As a Student, I want to scan a product barcode with my phone camera to auto-fill the product information, so that I can list items quickly without manual typing.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
       "owner": "Student"
     }
   ],
