@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:28:08.002Z",
+  "savedAt": "2026-12-01T05:29:14.337Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Low",
+      "owner": "Student"
+    },
+    {
+      "id": "b238eed3-8d0e-463e-852c-74a4077a658a",
+      "title": "US4 – View Updated Food Availability",
+      "description": "As a Student, I want to see real-time food availability on the cafeteria menu, so that I do not waste time ordering items that are no longer available.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
       "owner": "Student"
     }
   ],
