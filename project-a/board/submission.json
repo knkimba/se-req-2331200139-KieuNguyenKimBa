@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:00:09.309Z",
+  "savedAt": "2026-12-01T05:01:23.863Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "Low",
       "owner": "Student"
+    },
+    {
+      "id": "f91a1e9f-4f0b-4d86-bf27-9c48cbb7a2e2",
+      "title": "US5 - Manual Prerequisite Override with Audit Log",
+      "description": "As an Academic Advisor, I want to manually override course prerequisites with a mandatory reason recorded in an audit log, so that I can help students with special permission while keeping all changes trackable.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
