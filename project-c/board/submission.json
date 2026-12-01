@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:26:46.391Z",
+  "savedAt": "2026-12-01T05:28:08.002Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": "Student"
+    },
+    {
+      "id": "33b70a2a-d46c-47db-adab-d788fc06b107",
+      "title": "US3 – Receive Daily Special Promotional Notifications",
+      "description": "As a Student, I want to receive promotional notifications about daily special discounts, so that I can discover affordable meals and take advantage of cafeteria offers.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
       "owner": "Student"
     }
   ],
