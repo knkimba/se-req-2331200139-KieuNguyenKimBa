@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T04:59:01.308Z",
+  "savedAt": "2026-12-01T05:00:09.309Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -46,6 +46,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": "Student"
+    },
+    {
+      "id": "c1e3b60d-977d-4d0a-a0af-ca253bc9c1aa",
+      "title": "US4 - Early Morning Class Warning",
+      "description": "As a Student, I want to receive a warning when selecting an 8:00 AM class, so that I can make better scheduling decisions based on my personal preferences.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Low",
       "owner": "Student"
     }
   ],
