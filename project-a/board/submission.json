@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:01:23.863Z",
+  "savedAt": "2026-12-01T05:04:29.428Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "High",
       "owner": "Administrator/Staff"
+    },
+    {
+      "id": "d16e1285-51a6-4a8b-af33-189bf98253d7",
+      "title": "NFR Epic 1: Security: The system must protect student information and schedules so",
+      "description": "Security: The system must protect student information and schedules so that students can only view their own schedules. This prevents unauthorized access to private student data.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "2eb7844a-2916-4bef-aa41-e99aec4ec447",
+      "title": "NFR Epic 2: Performance: The system should respond quickly when students search fo",
+      "description": "Performance: The system should respond quickly when students search for courses, check prerequisites, or update their roadmaps. This helps students complete their tasks without waiting too long.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "832e8fa8-78d5-40c6-a039-67c46f6a2764",
+      "title": "NFR Epic 3: Usability: The system should have a simple and user-friendly interface",
+      "description": "Usability: The system should have a simple and user-friendly interface that allows students to easily drag and drop courses into their calendars. It should also warn students about early classes, such as 8:00 AM classes, to help them choose suitable schedules.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
