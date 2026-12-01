@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:14:53.169Z",
+  "savedAt": "2026-12-01T05:16:11.271Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "Urgent",
       "owner": "Student"
+    },
+    {
+      "id": "debfd04c-538f-4b38-8bd2-29ff00f369de",
+      "title": "US5 – Manage Approved Safe Exchange Zones",
+      "description": "As a University Administrator, I want to create, update, and remove approved Safe Exchange Zones, so that students can arrange physical transactions at safe and authorized campus locations.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
