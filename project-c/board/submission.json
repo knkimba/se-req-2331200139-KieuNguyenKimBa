@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:30:22.726Z",
+  "savedAt": "2026-12-01T05:31:18.539Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -66,6 +66,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Urgent",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "ceb4b0e6-174c-4bb0-8290-1c51cb6dc0d1",
+      "title": "US6 – Manage Kitchen Orders and Order Statuses",
+      "description": "As a Kitchen Staff Member, I want to view orders and update their status on a kitchen screen that still works offline for 10 minutes and syncs automatically when Wi-Fi returns, so that we can keep preparing food without delays.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
       "owner": "Administrator/Staff"
     }
   ],
