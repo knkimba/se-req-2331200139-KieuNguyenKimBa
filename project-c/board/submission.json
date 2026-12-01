@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:24:54.728Z",
+  "savedAt": "2026-12-01T05:26:46.391Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -22,6 +22,16 @@
       "id": "43812be4-665a-492c-a709-72a61d18c9af",
       "title": "US1 – Browse Menu and Order Food Online",
       "description": "As a Student, I want to browse the cafeteria menu and order food using my mobile phone, so that I can avoid long queues and save time during lunch breaks.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
+      "owner": "Student"
+    },
+    {
+      "id": "3791b63e-72bb-4db5-97b6-a30734310c5a",
+      "title": "US2 – Filter Menu Based on Food Allergies",
+      "description": "As a Student with food allergies, I want to filter menu items based on ingredients that I need to avoid, so that I can safely find suitable food without seeing items containing allergens.",
       "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
       "status": "todo",
       "type": "User Story",
