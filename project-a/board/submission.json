@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T04:57:36.315Z",
+  "savedAt": "2026-12-01T04:59:01.308Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -36,6 +36,16 @@
       "status": "todo",
       "type": "User Story",
       "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "1e3a98e1-19ad-4b09-9d31-985b5968e8df",
+      "title": "US3 - Build Four-Year Academic Roadmap",
+      "description": "As a Student, I want to add courses to my four-year roadmap regardless of seat limits while checking real-time seat availability during actual registration, so that I can plan my graduation path early.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
       "owner": "Student"
     }
   ],
