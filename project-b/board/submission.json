@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:13:30.327Z",
+  "savedAt": "2026-12-01T05:14:53.169Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -47,6 +47,16 @@
       "type": "User Story",
       "priority": "High",
       "owner": ""
+    },
+    {
+      "id": "ed98722c-9537-4626-834d-611e324093da",
+      "title": "US4 – Select Safe Exchange Zone Before Chatting",
+      "description": "As a Student, I want to select an approved Safe Exchange Zone before chatting with a seller or buyer, so that I can arrange physical exchanges in a safe and trusted location.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Urgent",
+      "owner": "Student"
     }
   ],
   "analysis": {
