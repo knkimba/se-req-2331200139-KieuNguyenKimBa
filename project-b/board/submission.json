@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-12-01T05:11:56.777Z",
+  "savedAt": "2026-12-01T05:13:30.327Z",
   "groups": [
     {
       "id": "30e3bc2b-a496-4363-9c5d-95ec25eeb14f",
@@ -37,6 +37,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "465fd8f1-9795-45b1-ad77-349d12ead941",
+      "title": "US3 – Create Fixed-Price or Auction Listings",
+      "description": "As a Student, I want to sell my items using either a fixed price or an auction, so that I can choose the selling method that best suits my needs.",
+      "groupId": "11b9330a-01e9-4264-af37-eddbc8751290",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "High",
+      "owner": ""
     }
   ],
   "analysis": {
